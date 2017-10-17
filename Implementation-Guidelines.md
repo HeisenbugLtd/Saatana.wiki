@@ -1,3 +1,5 @@
+# Data Sanitization
+
 Data sanitization is an interesting issue. In a highly secure environment we'd like to guarantee that no traces of sensitive material is left lying around. The most useful approach would be based on [Rod Chapman's blog post](https://proteancode.com/2017/06/15/new-paper-sanitizing-sensitive-data-how-to-get-it-right-or-at-least-less-wrong/) ([PDF](http://proteancode.com/wp-content/uploads/2017/06/ae2017_final3_for_web.pdf))
 
 Unfortunately, at the time of writing this, the approach has several issues:
