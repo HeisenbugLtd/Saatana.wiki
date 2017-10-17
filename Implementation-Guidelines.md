@@ -6,7 +6,7 @@ Unfortunately, at the time of writing this, the approach has several issues:
 
 * limited types (by-reference semantic/no copying)
 
-    _Does not work_ with postconditions as 'Old cannot be used with limited types (as using 'Old implies copying).
+    _Does not work_ with postconditions as 'Old cannot be used with limited types (using 'Old naturally implies copying).
 
 * tagged types
 
