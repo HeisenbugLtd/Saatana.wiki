@@ -16,4 +16,4 @@ Unfortunately, at the time of writing this, the approach has several issues:
 
     Include tagged components which should make the containing record a by-reference type. This at least solves the problem of guaranteeing by-reference semantics and does not pose a problems with proof functions. This is a bit more work than outlined in the above paper, but seems practical.
 
-    _Things to think about here_: **Derived data**. For instance, the H function in the Crypto.Phelix component takes key material, which surely is sensitive, but as these are simple 32-bit integers passed by copy.
+    _Things to think about here_: **Derived data**. For instance, the H function in the Crypto.Phelix component takes key material, which surely is sensitive, but these are simple 32-bit integers passed by copy.
